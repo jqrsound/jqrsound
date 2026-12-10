@@ -8,11 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://jqrsound.com">Website</a> •
-  <a href="mailto:hi@jqrsound.com">Contact</a>
-</p>
-
-<p align="center">
   <img src="https://skillicons.dev/icons?i=linux,windows,apple,c,cpp,docker" />
 </p>
 
@@ -75,4 +70,3 @@ My audio background taught me how to:
 ## Contact
 
 - Website: https://jqrsound.com
-- Email: hi@jqrsound.com
